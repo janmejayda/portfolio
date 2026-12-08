@@ -16,7 +16,7 @@ function About() {
 
       <p className="about-description">
        
-        after completing my <strong>Bachelor of Science in Computer Science (2026)</strong>.
+        After completing my <strong>Bachelor of Science in Computer Science (2026)</strong>.
         I'm a passionate and aspiring software developer currently pursuing my <strong>Master of Computer Applications (MCA)</strong>,
  
  With a strong interest in modern web technologies, problem-solving, and software development, I focus on writing clean, efficient code and building responsive digital experiences.
